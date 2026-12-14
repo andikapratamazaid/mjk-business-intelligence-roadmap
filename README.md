@@ -1,4 +1,4 @@
-# Building the MJK Data-Driven EPC — A Business Intelligence Roadmap
+# Building the MJK Data-Driven EPC A Business Intelligence Roadmap
 
 **From weekly reports to strategic intelligence: one company, one truth.**
 
