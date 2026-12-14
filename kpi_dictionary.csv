@@ -1,0 +1,11 @@
+level,kpi,definition,source,cadence
+Director,Pipeline coverage,Weighted pipeline / target,Pipeline sample,Weekly
+Director,Client concentration,Share of book by client group,Company profile,Monthly
+Director,Expected gross profit,Weighted pipeline x margin,Pipeline sample,Monthly
+Project Manager,SPI,Earned weight / planned weight,Weekly progress,Weekly
+Project Manager,Weekly velocity,Progress points gained per week,Progress report,Weekly
+Project Manager,Stalled packages,Packages with zero weekly gain,Progress report,Weekly
+Site,Plan achievement,Planned work-days achieved,Action plan,Daily
+Site,Checklist pass rate,Signed checklist items / scope,Checklist,Per handover
+Commercial,Claim earned weight,Earned weight at claim stage,BoQ claim,Per claim
+Commercial,Next claim forecast,Scenario earned weight range,BoQ claim,Per claim
